@@ -17,7 +17,7 @@ export const galleryPhotos: GalleryPhoto[] = [
   { src: '/Zealots/Corporate Events/zealots_corporate_11.jpeg', category: 'corporate', alt: 'Zealots Dance Crew performing at Hyderabad corporate event' },
   { src: '/Zealots/Corporate Events/zealots_corporate_12_1.jpeg', category: 'corporate', alt: 'Zealots Dance Crew family day performance Hyderabad' },
   { src: '/Zealots/Corporate Events/zealots_corporate_13.jpeg', category: 'corporate', alt: 'Zealots Dance Crew family day corporate celebration Hyderabad' },
-  { src: '/Zealots/Corporate Events/zealots_corporate_15.png', category: 'corporate', alt: 'Zealots Dance Crew corporate event promotional photo Hyderabad' },
+  { src: '/Zealots/Corporate Events/zealots_corporate_15.jpg', category: 'corporate', alt: 'Zealots Dance Crew corporate event promotional photo Hyderabad' },
   { src: '/Zealots/Corporate Events/zealots_corporate_17.jpg', category: 'corporate', alt: 'Zealots Dance Crew performing at a corporate event Hyderabad' },
   { src: '/Zealots/Corporate Events/zealots_corporate_18.jpg', category: 'corporate', alt: 'Zealots Dance Crew corporate dance performance photo' },
   { src: '/Zealots/Corporate Events/zealots_corporate_19.jpg', category: 'corporate', alt: 'Zealots Dance Crew MD family day celebration Hyderabad' },

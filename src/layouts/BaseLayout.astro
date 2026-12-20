@@ -13,7 +13,7 @@ const {
   description = 'Zealots Dance Crew — Hyderabad\'s premier corporate dance group. Specialising in corporate events, sangeet performances, workshops, and flash mobs since 2018. 120+ collaborators across organisations.'
 } = Astro.props;
 
-const ogImage = `${SITE}/og-image.png`;
+const ogImage = `${SITE}/og-image.jpg`;
 
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -113,15 +113,16 @@ const jsonLd = {
   <meta name="geo.placename" content="Hyderabad" />
 
   <!-- Favicon -->
-  <link rel="icon" type="image/png" href="/logo.png" />
+  <link rel="icon" type="image/png" href="/logo-sm.png" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Zealots Dance Crew" />
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
-  <meta property="og:url" content={SITE} />
+  <meta property="og:url" content={new URL(Astro.url.pathname, SITE).href} />
   <meta property="og:image" content={ogImage} />
+  <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:locale" content="en_IN" />

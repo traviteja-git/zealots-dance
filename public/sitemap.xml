@@ -5,7 +5,7 @@
   <!-- Homepage -->
   <url>
     <loc>https://zealotsdance.com/</loc>
-    <lastmod>2026-04-06</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -13,7 +13,7 @@
   <!-- Gallery — all photos live here -->
   <url>
     <loc>https://zealotsdance.com/gallery/</loc>
-    <lastmod>2026-04-06</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
 
@@ -27,7 +27,7 @@
     <image:image><image:loc>https://zealotsdance.com/Zealots/Corporate%20Events/zealots_corporate_11.jpeg</image:loc><image:title>Zealots Dance Crew performing at Hyderabad corporate event</image:title></image:image>
     <image:image><image:loc>https://zealotsdance.com/Zealots/Corporate%20Events/zealots_corporate_12_1.jpeg</image:loc><image:title>Zealots Dance Crew family day performance Hyderabad</image:title></image:image>
     <image:image><image:loc>https://zealotsdance.com/Zealots/Corporate%20Events/zealots_corporate_13.jpeg</image:loc><image:title>Zealots Dance Crew family day corporate celebration Hyderabad</image:title></image:image>
-    <image:image><image:loc>https://zealotsdance.com/Zealots/Corporate%20Events/zealots_corporate_15.png</image:loc><image:title>Zealots Dance Crew corporate event promotional photo Hyderabad</image:title></image:image>
+    <image:image><image:loc>https://zealotsdance.com/Zealots/Corporate%20Events/zealots_corporate_15.jpg</image:loc><image:title>Zealots Dance Crew corporate event promotional photo Hyderabad</image:title></image:image>
     <image:image><image:loc>https://zealotsdance.com/Zealots/Corporate%20Events/zealots_corporate_17.jpg</image:loc><image:title>Zealots Dance Crew performing at a corporate event Hyderabad</image:title></image:image>
     <image:image><image:loc>https://zealotsdance.com/Zealots/Corporate%20Events/zealots_corporate_18.jpg</image:loc><image:title>Zealots Dance Crew corporate dance performance photo</image:title></image:image>
     <image:image><image:loc>https://zealotsdance.com/Zealots/Corporate%20Events/zealots_corporate_19.jpg</image:loc><image:title>Zealots Dance Crew MD family day celebration Hyderabad</image:title></image:image>
@@ -85,7 +85,7 @@
   <!-- About -->
   <url>
     <loc>https://zealotsdance.com/about/</loc>
-    <lastmod>2026-04-06</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -93,7 +93,7 @@
   <!-- The Crew -->
   <url>
     <loc>https://zealotsdance.com/crew/</loc>
-    <lastmod>2026-04-06</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -101,7 +101,7 @@
   <!-- Book Us -->
   <url>
     <loc>https://zealotsdance.com/book/</loc>
-    <lastmod>2026-04-06</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
